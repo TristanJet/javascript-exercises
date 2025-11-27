@@ -93,6 +93,7 @@ const picArray = [
 ];
 
 const imgdir = 'img';
+const srcpath = '../'
 const section = document.getElementById('pictures');
 const dialog = document.getElementsByTagName('dialog')[0];
 const span = dialog.getElementsByTagName('span')[0];
@@ -108,8 +109,8 @@ for (let i = 0; i < picArray.length; i++) {
 
   const figure = document.createElement('figure');
   const img = document.createElement('img');
-  img.src = item.image.medium;
-  img.alt = item.title;
+  img.src = srcpath + item.image.medium;
+  img.alt = srcpath + item.title;
   const figcaption = document.createElement('figcaption');
   figcaption.innerText = item.caption;
 
@@ -130,7 +131,7 @@ function articleClick(e) {
   const img = dialog.getElementsByTagName('img')[0];
 
   const med = article_img.src;
-  const large = imgdir + med.substring(med.lastIndexOf('/'), med.length);
+  const large = srcpath + imgdir + med.substring(med.lastIndexOf('/'), med.length);
 
   img.src = large;
   img.alt = article_img.alt;

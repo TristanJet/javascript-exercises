@@ -92,6 +92,7 @@ const picArray = [
   },
 ];
 
+const srcpath = '../'
 const section = document.getElementById('pictures');
 for (let i = 0; i < picArray.length; i++) {
   const item = picArray[i];
@@ -103,8 +104,8 @@ for (let i = 0; i < picArray.length; i++) {
 
   const figure = document.createElement('figure');
   const img = document.createElement('img');
-  img.src = item.image.medium;
-  img.alt = item.title;
+  img.src = srcpath + item.image.medium;
+  img.alt = srcpath + item.title;
   const figcaption = document.createElement('figcaption');
   figcaption.innerText = item.caption;
 
